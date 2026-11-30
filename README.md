@@ -31,8 +31,8 @@ Trasformare i dati grezzi del negozio (fatture, righe fattura, brani, album, art
 ```
 Chinook_BI/
 ├── README.md         ← questa pagina
-├── Chinook_BI.pbix   ← report Power BI (modello, misure DAX, oggetti visivi Python)
-└── Chinook_BI.pdf    ← esportazione PDF del report, con la documentazione completa
+├── Chinook_BI.pdf    ← esportazione PDF del report, con la documentazione completa
+└── Chinook_BI.pbix   ← report Power BI (modello, misure DAX, oggetti visivi Python)
 ```
 
 Il codice SQL dei modelli e dei test dbt e gli script Python sono riportati nelle pagine *Documentazione* del report; gli script Python sono inoltre visibili all'interno dei relativi oggetti visivi nel file .pbix.
